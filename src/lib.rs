@@ -1,7 +1,7 @@
 //! SigmaOS boxes component.
 //!
 //! Rust implementation of `archlinux/boxes` (arch-boxes on GitLab): the
-//! tool that builds QCOW2 disk images of Arch Linux for VMs/cloud.
+//! tool that builds QCOW2 disk images of SigmaOS for VMs/cloud.
 //!
 //! Upstream `arch-boxes` is a bash tool using mkosi/systemd-repart to
 //! produce bootable images. This port implements the image-build model:

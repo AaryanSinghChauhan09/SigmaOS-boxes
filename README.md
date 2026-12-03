@@ -1,6 +1,6 @@
 # SigmaOS-boxes
 
-SigmaOS boxes component (Arch Linux inspired)
+SigmaOS boxes component (SigmaOS inspired)
 
 - **Category:** Messaging
 - **Engine:** messaging

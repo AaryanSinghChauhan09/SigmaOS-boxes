@@ -3,8 +3,8 @@ name = "SigmaOS-boxes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS boxes component (Arch Linux inspired)"
-upstream = ["https://gitlab.archlinux.org/archlinux/boxes"]
+description = "SigmaOS boxes component (SigmaOS inspired)"
+upstream = ["https://gitlab.mirror.sigmaos.org/archlinux/boxes"]
 
 [contract]
 provides = ["image-build-plan", "disk-layout", "mkosi-manifest"]
