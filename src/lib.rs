@@ -17,4 +17,4 @@ pub mod image;
 
 pub use disk::{DiskImage, Filesystem, Partition, PartitionTable};
 pub use error::BoxesError;
-pub use image::{BootMode, ImageBuild, ImageFormat, PackageSet, build_plan};
+pub use image::{build_plan, BootMode, ImageBuild, ImageFormat, PackageSet};

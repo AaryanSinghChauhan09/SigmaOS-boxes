@@ -105,16 +105,25 @@ pub fn build_plan(build: &ImageBuild) -> Result<BuildPlan, crate::BoxesError> {
         ImageFormat::Qcow2Compressed => "qcow2.xz",
     };
     let mkosi_conf = vec![
-        format!("[Output] Format={}", match build.format {
-            ImageFormat::Qcow2 => "qcow2",
-            ImageFormat::Raw => "raw",
-            ImageFormat::Qcow2Compressed => "compressed",
-        }),
+        format!(
+            "[Output] Format={}",
+            match build.format {
+                ImageFormat::Qcow2 => "qcow2",
+                ImageFormat::Raw => "raw",
+                ImageFormat::Qcow2Compressed => "compressed",
+            }
+        ),
         format!("[Content] Packages={}", pacstrap.join(" ")),
         format!("[Host] Architecture={}", build.arch),
     ];
     Ok(BuildPlan {
-        output_file: format!("archlinux-{}-{}-{}.{}", build.release, build.arch, build.boot_mode_name(), ext),
+        output_file: format!(
+            "archlinux-{}-{}-{}.{}",
+            build.release,
+            build.arch,
+            build.boot_mode_name(),
+            ext
+        ),
         pacstrap_pkgs: pacstrap,
         needs_uefi_boot: matches!(build.boot_mode, BootMode::Uefi | BootMode::Both),
         needs_bios_boot: matches!(build.boot_mode, BootMode::Bios | BootMode::Both),

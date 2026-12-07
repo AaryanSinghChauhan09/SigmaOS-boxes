@@ -73,13 +73,22 @@ impl DiskImage {
             table: PartitionTable::Gpt,
             partitions: vec![
                 Partition {
-                    number: 1, name: "esp".into(), start_mib: 1,
-                    size_mib: 512, fs: Filesystem::Vfat,
-                    mount_point: "/boot".into(), boot: true,
+                    number: 1,
+                    name: "esp".into(),
+                    start_mib: 1,
+                    size_mib: 512,
+                    fs: Filesystem::Vfat,
+                    mount_point: "/boot".into(),
+                    boot: true,
                 },
                 Partition {
-                    number: 2, name: "root".into(), start_mib: 513,
-                    size_mib: 0, fs, mount_point: "/".into(), boot: false,
+                    number: 2,
+                    name: "root".into(),
+                    start_mib: 513,
+                    size_mib: 0,
+                    fs,
+                    mount_point: "/".into(),
+                    boot: false,
                 },
             ],
         }
