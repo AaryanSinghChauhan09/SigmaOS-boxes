@@ -1,6 +1,6 @@
 //! Integration tests for sigmaos-boxes.
 
-use sigmaos_boxes::{build_plan, BootMode, DiskImage, Filesystem, ImageBuild, ImageFormat};
+use sigmaos_boxes::{build_plan, BootMode, DiskImage, Filesystem, ImageBuild};
 
 #[test]
 fn test_cloud_image_plan() {
