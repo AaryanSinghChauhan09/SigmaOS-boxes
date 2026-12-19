@@ -1,6 +1,6 @@
 ---
 name: sigmaos-boxes-maintenance
-description: Maintain SigmaOS-boxes (system): SigmaOS boxes component (SigmaOS inspired)
+description: "Maintain SigmaOS-boxes (system): SigmaOS boxes component (SigmaOS inspired)"
 ---
 
 # SigmaOS-boxes Maintenance & Parity Skill
