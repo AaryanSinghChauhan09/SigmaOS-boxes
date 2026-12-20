@@ -3,7 +3,7 @@ name = "SigmaOS-boxes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS boxes component (SigmaOS inspired)"
+description = "Disk image model — GPT partition layout for Arch images"
 upstream = ["https://gitlab.mirror.sigmaos.org/archlinux/boxes"]
 
 [contract]
