@@ -1,6 +1,6 @@
 # SigmaOS-boxes
 
-SigmaOS boxes component (SigmaOS inspired)
+Disk image model — GPT partition layout for Arch images.
 
 ## Overview
 
