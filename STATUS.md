@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS boxes component (SigmaOS inspired)
+- **Description:** Disk image model — GPT partition layout for Arch images
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-boxes` · Version `0.1.0` · Kind `messaging` · Category `Messaging`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
