@@ -4,7 +4,7 @@ SigmaOS boxes component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** image-build-plan, disk-layout, mkosi-manifest
+- **Provides:** `image-build-plan`, `disk-layout`, `mkosi-manifest`
 - **Maturity:** Implemented
 - **Language:** rust
 
