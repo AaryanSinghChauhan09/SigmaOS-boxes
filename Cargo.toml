@@ -3,7 +3,7 @@ name = "sigmaos-boxes"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos_boxes component"
+description = "Disk image model — GPT partition layout for Arch images"
 
 [lib]
 name = "sigmaos_boxes"
